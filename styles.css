@@ -67,15 +67,62 @@ b, strong { font-weight: 600; }
   align-content: center;
 }
 @media (min-width: 900px) {
-  .about { grid-template-columns: minmax(180px, 1fr) minmax(0, 1.7fr) minmax(0, 1.3fr); column-gap: 5vw; align-items: center; }
+  .about { grid-template-columns: minmax(340px, 1.45fr) minmax(0, 1.55fr) minmax(0, 1.15fr); column-gap: 4vw; align-items: center; }
 }
-.polaroid {
-  width: min(100%, 220px);
-  padding: 9px 9px 30px;
-  background: #fff;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, .12), 0 8px 24px rgba(0, 0, 0, .08);
+/* The dossier: a paper card, a clipped photo, a card behind it and a ticket stub.
+   Everything is placed in % of the collage and sized in cqw, so it scales as one piece. */
+.dossier {
+  position: relative; width: min(100%, 460px); aspect-ratio: 1 / 1.08;
+  container-type: inline-size; margin: 0;
 }
-.polaroid img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+.dossier > * { position: absolute; }
+.dossier__card {
+  left: 2%; top: 6%; width: 74%; height: 84%;
+  padding: 9cqw 6cqw 0;
+  background: #e8e2d8;
+  background-image: radial-gradient(rgba(0,0,0,.035) 1px, transparent 1px);
+  background-size: 3px 3px;
+  box-shadow: 0 1px 2px rgba(0,0,0,.12), 0 10px 28px rgba(0,0,0,.10);
+  transform: rotate(-.6deg);
+}
+.dossier__head { font-size: 3.4cqw; font-weight: 600; text-transform: uppercase; letter-spacing: .02em; margin-bottom: 9cqw; }
+.dossier__label { font-size: 2.5cqw; font-weight: 600; text-transform: uppercase; letter-spacing: .02em; margin-top: 4.5cqw; }
+.dossier__hand {
+  width: 38cqw; margin-top: 1.2cqw; padding-bottom: .6cqw;
+  font-family: "La Belle Aurore", cursive; font-size: 4.3cqw; line-height: 1.28; color: #2a2a2a;
+  background-image: linear-gradient(#5a5a5a, #5a5a5a); background-size: 100% 1px; background-repeat: no-repeat; background-position: 0 100%;
+}
+.dossier__label--story { position: absolute; left: 6cqw; top: 62cqw; margin: 0; }
+.dossier__hand--story { position: absolute; left: 6cqw; top: 65.5cqw; width: 62cqw; background-image: repeating-linear-gradient(transparent 0 calc(5.5cqw - 1px), #5a5a5a calc(5.5cqw - 1px) 5.5cqw); background-size: auto; line-height: 5.5cqw; }
+.dossier__badge {
+  left: 71%; top: 9%; width: 18%; height: 34%;
+  background: linear-gradient(160deg, #22344f, #0f1c30); border-radius: 1.4cqw;
+  box-shadow: 0 4px 12px rgba(0,0,0,.18); transform: rotate(2deg);
+  display: flex; align-items: flex-end; justify-content: center; padding-bottom: 3cqw;
+}
+.dossier__badge span { writing-mode: vertical-rl; transform: rotate(180deg); color: #c9d3e3; font-size: 2.6cqw; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; }
+.dossier__photo {
+  left: 45%; top: 12%; width: 40%; height: 50%; overflow: hidden; background: #ddd;
+  box-shadow: 0 2px 4px rgba(0,0,0,.15), 0 12px 26px rgba(0,0,0,.14);
+  transform: rotate(.8deg);
+}
+.dossier__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; filter: grayscale(1) contrast(1.08); transform: scale(1.65); transform-origin: 50% 62%; }
+.dossier__clip { left: 74.5%; top: 6.5%; width: 5.5%; transform: rotate(4deg); }
+.dossier__ticket {
+  left: -3%; top: 80%; width: 56%; height: 24%;
+  display: flex; background: #f3f0ea; border-radius: .8cqw;
+  box-shadow: 0 2px 4px rgba(0,0,0,.14), 0 12px 24px rgba(0,0,0,.12);
+  transform: rotate(-1.4deg);
+  font-family: "IBM Plex Mono", ui-monospace, monospace; color: #222;
+}
+.dossier__ticket-edge { width: 5%; background: #c8352b; border-radius: .8cqw 0 0 .8cqw; }
+.dossier__ticket-body { flex: 1; padding: 2.4cqw 3cqw; display: flex; flex-direction: column; gap: 1cqw; }
+.dossier__ticket-top { display: flex; justify-content: space-between; align-items: center; font-size: 2.1cqw; font-weight: 500; text-transform: uppercase; letter-spacing: .06em; color: #c8352b; }
+.dossier__barcode { width: 15cqw; height: 3.4cqw; background: repeating-linear-gradient(90deg, #222 0 1px, transparent 1px 2px, #222 2px 4px, transparent 4px 5px, #222 5px 6px, transparent 6px 8px); }
+.dossier__ticket-name { font-size: 2.3cqw; text-transform: uppercase; }
+.dossier__ticket-grid { display: grid; grid-template-columns: repeat(3, auto); gap: 1.2cqw 3cqw; }
+.dossier__ticket-grid p { font-size: 2.9cqw; font-weight: 500; text-transform: uppercase; line-height: 1.1; }
+.dossier__ticket-grid span { display: block; font-size: 1.7cqw; font-weight: 400; color: #777; text-transform: uppercase; }
 .about__name { margin-top: 28px; font-size: 18px; font-weight: 500; letter-spacing: -0.02em; }
 .about__id .tiny { margin-top: 14px; color: var(--mute); }
 .about__col { display: flex; flex-direction: column; gap: 40px; }

@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=La+Belle+Aurore&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body class="home">
@@ -28,8 +28,34 @@
     <!-- About -->
     <section class="board about" id="about" aria-labelledby="about-h">
       <div class="about__id">
-        <figure class="polaroid">
-          <img src="assets/profile.jpg" alt="Portrait of Andi Naufal at the Apple Developer Academy" width="768" height="1024" style="object-position:50% 70%">
+        <figure class="dossier" aria-label="A collage about Andi: a paper card with handwritten answers, a black-and-white portrait clipped to it, and a ticket stub from Batu to Bali.">
+          <div class="dossier__card" aria-hidden="true">
+            <p class="dossier__head">Behind the work</p>
+            <p class="dossier__label">Name</p>
+            <p class="dossier__hand">Andi Naufal<br>Falah Muhamad</p>
+            <p class="dossier__label">Home</p>
+            <p class="dossier__hand">Batu, East Java<br>now Bali</p>
+            <p class="dossier__label dossier__label--story">Tell us about your story</p>
+            <p class="dossier__hand dossier__hand--story">From research notes to native Swift, and back again.</p>
+          </div>
+          <div class="dossier__badge" aria-hidden="true"><span>Bali · 2026</span></div>
+          <div class="dossier__photo"><img src="assets/profile.jpg" alt="Portrait of Andi Naufal at the Apple Developer Academy" width="768" height="1024"></div>
+          <svg class="dossier__clip" viewBox="0 0 24 64" aria-hidden="true"><path d="M7 20 V8 a5 5 0 0 1 10 0 V50 a8 8 0 0 1 -16 0 V14" fill="none" stroke="#9a9a9a" stroke-width="2.2" stroke-linecap="round"/></svg>
+          <div class="dossier__ticket" aria-hidden="true">
+            <div class="dossier__ticket-edge"></div>
+            <div class="dossier__ticket-body">
+              <p class="dossier__ticket-top"><span>Boarding pass</span><span class="dossier__barcode"></span></p>
+              <p class="dossier__ticket-name">Naufal/Andi</p>
+              <div class="dossier__ticket-grid">
+                <p><span>From</span>Batu</p>
+                <p><span>To</span>Bali</p>
+                <p><span>Date</span>Feb 2026</p>
+                <p><span>Gate</span>Xcode</p>
+                <p><span>Seat</span>01A</p>
+                <p><span>Class</span>UX → iOS</p>
+              </div>
+            </div>
+          </div>
         </figure>
         <p class="about__name">Andi Naufal</p>
         <ul class="tiny">
