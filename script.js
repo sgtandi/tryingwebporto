@@ -1,3 +1,10 @@
+// Start the screen title's animation once it scrolls into view
+const screenBoard = document.querySelector('.screen');
+if (screenBoard && 'IntersectionObserver' in window) {
+  const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { screenBoard.classList.add('is-on'); io.disconnect(); } }, { threshold: 0.5 });
+  io.observe(screenBoard);
+} else if (screenBoard) screenBoard.classList.add('is-on');
+
 // Live clocks: any <time data-clock="Area/City">
 const clocks = [...document.querySelectorAll('[data-clock]')].map((el) => ({
   el,

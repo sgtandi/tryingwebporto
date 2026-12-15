@@ -11,18 +11,33 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=La+Belle+Aurore&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body class="home">
   <main>
 
-    <!-- Cover -->
-    <section class="board cover" aria-label="Cover">
-      <h1 class="cover__type">
-        <span class="jl"><span class="w"><span style="--d:0ms">Andi</span></span> <span class="w"><span style="--d:60ms">Naufal</span></span></span>
-        <span class="jl jl--c"><span class="w"><span style="--d:110ms">2026</span></span> <span class="w"><span style="--d:170ms">Portfolio</span></span></span>
-        <span class="jl"><span class="w"><span style="--d:220ms"><span class="nc">i</span>OS</span></span> <span class="w"><span style="--d:280ms">Developer</span></span> <span class="w"><span style="--d:340ms">&amp;</span></span></span>
-        <span class="jl"><span class="w"><span style="--d:330ms">UI/UX</span></span> <span class="w"><span style="--d:390ms">Designer</span></span></span>
-      </h1>
+    <!-- Cover: the desk, seen from across the room -->
+    <section class="board cover" aria-labelledby="cover-h">
+      <div class="runhead"><span>Andi Naufal | Portfolio</span><span>2026</span></div>
+      <figure class="cover__shot">
+        <img src="assets/hero/desk-behind.jpg" alt="Andi seated at a pink iMac on a long dark desk, face hidden behind the screen, against a white studio backdrop." width="1680" height="944" fetchpriority="high">
+      </figure>
+      <p class="cover__line" id="cover-h"><span><span class="nc">i</span>OS Developer &amp; UI/UX Designer</span><a href="#screen">Take a seat ↓</a></p>
+    </section>
+
+    <!-- Screen: the same desk from the chair; the title sits on the iMac's display -->
+    <section class="board screen" id="screen" aria-label="Title">
+      <div class="screen__stage">
+        <img class="screen__shot" src="assets/hero/desk-pov.jpg" alt="" width="1680" height="944" loading="lazy">
+        <div class="screen__display">
+          <h1 class="cover__type">
+            <span class="jl"><span class="w"><span style="--d:0ms">Andi</span></span> <span class="w"><span style="--d:60ms">Naufal</span></span></span>
+            <span class="jl jl--c"><span class="w"><span style="--d:110ms">2026</span></span> <span class="w"><span style="--d:170ms">Portfolio</span></span></span>
+            <span class="jl"><span class="w"><span style="--d:220ms"><span class="nc">i</span>OS</span></span> <span class="w"><span style="--d:280ms">Developer</span></span> <span class="w"><span style="--d:340ms">&amp;</span></span></span>
+            <span class="jl"><span class="w"><span style="--d:330ms">UI/UX</span></span> <span class="w"><span style="--d:390ms">Designer</span></span></span>
+          </h1>
+        </div>
+      </div>
     </section>
 
     <!-- About -->

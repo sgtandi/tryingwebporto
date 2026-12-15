@@ -12,6 +12,8 @@ boards: a justified uppercase cover, an about page with a polaroid, and a ruled 
 - **Contents:** a running head ("Andi Naufal | Portfolio" / "Contents"), then a table in the lower right: number, project in bold uppercase, and sub-items "01.1 / The brief" that link into the case studies, each on its own grey rule.
 - **Case studies:** the same running head and type; the title uses the cover style.
 
+- **Cover (Dec 2026):** two photo boards open the home page. First `assets/hero/desk-behind.jpg`: Andi at a pink iMac, face hidden, with a running head above and the role line under it. Then `assets/hero/desk-pov.jpg`: the view from the chair; the justified cover type sits on the iMac's white screen (`.screen__display`, placed in % of the photo; the screen spans x 517–1164, y 111–424 of 1680×944). Both images were generated in Canva from `assets/profile.jpg`.
+
 ## Files
 
 - `styles.css` is the only stylesheet, shared by the home page and `work/*.html`.
