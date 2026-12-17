@@ -12,7 +12,7 @@ boards: a justified uppercase cover, an about page with a polaroid, and a ruled 
 - **Contents:** a running head ("Andi Naufal | Portfolio" / "Contents"), then a table in the lower right: number, project in bold uppercase, and sub-items "01.1 / The brief" that link into the case studies, each on its own grey rule.
 - **Case studies:** the same running head and type; the title uses the cover style.
 
-- **Home (Dec 2026):** `index.html` is self-contained (inline styles and a small inline script), in the style of odama.io: Geist Mono body with Geist Pixel display type, a grey hero with the portrait, a left label and right statement per section, a stats row, four habit cards (#f5f4f0), a project list that swaps a preview image on hover, numbered experience rows, and a giant "Let's talk." with an olive card and orange button. The case studies in `work/` still use `styles.css` and `script.js`.
+- **Home (Dec 2026):** `index.html` is self-contained (inline styles and a small inline script), in the style of odama.io: Geist Mono body with Geist Pixel display type, a grey hero with the portrait, a left label and right statement per section, a stats row, four habit cards (#f5f4f0), a project list that swaps a preview image on hover, numbered experience rows, and a giant "Let's talk." with an olive card and orange button. The case studies in `work/` use `styles.css` (its last section, "2026 reskin", applies the same look: pill top bar, Geist Pixel titles and leads, warm cards, orange numbers, the same "Let's talk." footer) and `script.js` for the clock and image zoom. Bump the `?v=` on the stylesheet link when the CSS changes.
 
 ## Files
 
