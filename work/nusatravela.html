@@ -8,27 +8,35 @@
   <meta name="description" content="NusaTravela, a six-week UX case study for an online travel agent app that surfaces nearby and hidden-gem destinations and lets travellers skip the ticket queue.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist+Pixel&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=2026-12b">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=gallery2">
 </head>
 <body>
 
   <!-- Hand-written page (richer than the generated template). Source: Behance case study, published 24 July 2022. -->
 
-  <header class="top">
-    <div class="wrap top__bar">
-      <a href="../index.html">Andi Naufal</a>
-      <nav class="top__nav" aria-label="Work">
-        <a href="alertaapp.html">Alerta</a>
-        <a href="doselatch.html">DoseLatch</a>
-        <a href="nusatravela.html" aria-current="page">NusaTravela</a>
-        <a href="other.html">Other projects</a>
+  <header class="site">
+    <div class="site__brand">
+      <button class="site__menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+      <a class="site__name" href="../index.html">Andi Naufal</a>
+      <nav class="menu" id="menu" aria-label="Site" hidden>
+        <ul>
+          <li><a href="../index.html">Work <i>↗</i></a></li>
+          <li><a href="../about.html">About <i>↗</i></a></li>
+          <li><a href="../about.html#experience">Experience <i>↗</i></a></li>
+          <li><a href="../work/other.html">Other projects <i>↗</i></a></li>
+          <li><a href="../assets/cv_andinaufal.pdf">Résumé <i>↗</i></a></li>
+          <li><a href="mailto:andinaufal0608@gmail.com">Contact <i>↗</i></a></li>
+        </ul>
+        <a class="menu__mail" href="mailto:andinaufal0608@gmail.com">andinaufal0608@gmail.com</a>
       </nav>
     </div>
+    <span class="site__year">©2026</span>
   </header>
 
   <main class="case">
     <section class="cs-hero">
+      <div class="cs-hero__text">
       <div class="dateline mono">
         <span>Case study 03 / 03</span>
         <span>UI/UX case study, mobile</span>
@@ -36,20 +44,18 @@
       </div>
       <h1 class="cs-title"><span>NusaTravela</span></h1>
       <p class="cs-deck">An online travel agent app for the holiday destinations <em>near you</em>, and the end of queuing for a ticket when you get there.</p>
+        <a class="cs-back" href="../index.html">‹ All work</a>
+      </div>
+      <figure class="cs-hero__img"><img src="../assets/nusatravela/hero.jpg" alt="NusaTravela case study cover: two phones showing the home screen and a destination" fetchpriority="high"></figure>
+    </section>
 
-      <dl class="cs-meta mono">
+    <dl class="cs-meta mono">
         <div><dt>Role</dt><dd>UX Lead &amp; UX Researcher</dd></div>
         <div><dt>Team</dt><dd>5 people: 1 UX lead, 1 UX researcher, 3 UI designers</dd></div>
         <div><dt>Duration</dt><dd>6 weeks, 2022</dd></div>
         <div><dt>Tools</dt><dd>Figma, Adobe Photoshop</dd></div>
         <div><dt>Link</dt><dd><a href="https://www.behance.net/gallery/148865531/NusaTravela-Online-Travel-Agent-App" target="_blank" rel="noopener">Behance case study ↗</a></dd></div>
       </dl>
-    </section>
-
-    <figure class="cs-cover cs-cover--crop">
-      <img class="cs-cover__img" src="../assets/nusatravela/hero.jpg" alt="NusaTravela case study cover: two phones showing the home screen with nearby destinations and the Pulau Bekantan detail screen, beside the line 'Online Travel Agent app that offers the best Holiday Destinations near you'." width="1438" height="800" fetchpriority="high">
-      <figcaption class="cs-figcap mono">Fig. 1: The final design, from the Behance case study.</figcaption>
-    </figure>
 
     <!-- § 01 Brief -->
     <section class="cs-block" id="brief">
@@ -367,32 +373,26 @@
     </section>
 
     <a class="cs-next" href="other.html">
-      <span class="cs-next__label mono">Next: 04</span>
+      <span class="cs-next__label mono">Next project</span>
       <span class="cs-next__title"><span>Other projects</span><span aria-hidden="true">→</span></span>
+    
+      <img class="cs-next__img" src="../assets/other/qourt.jpg" alt="" loading="lazy">
+      <span class="cs-next__arrow" aria-hidden="true">↗</span>
     </a>
   </main>
 
-  <footer class="foot" id="contact">
-    <div class="talk">
-      <h2 class="talk__big">Let’s<br>talk.</h2>
-      <div class="talk__card">
-        <p>Have an app in mind?<br>Say hello.</p>
-        <div class="btns">
-          <a class="btn" href="mailto:andinaufal0608@gmail.com">Email me</a>
-          <a class="btn btn--accent" href="../assets/cv_andinaufal.pdf">Résumé (PDF)</a>
-        </div>
-      </div>
-    </div>
-    <div class="links">
-      <span></span>
-      <div>
-        <div><p class="label">Socials</p><ul><li><a href="https://linkedin.com/in/andinaufalfm">LinkedIn</a></li><li><a href="https://github.com/sgtandi">GitHub</a></li><li><a href="https://www.behance.net/andinaufal2">Behance</a></li></ul></div>
-        <div><p class="label">Pages</p><ul><li><a href="../index.html">Home</a></li><li><a href="#">Back to top</a></li></ul></div>
-      </div>
-    </div>
-    <div class="foot__base"><span>© 2026 Andi Naufal</span><span>Bali, <time data-clock="Asia/Makassar">--:--</time> WITA</span></div>
+  <footer class="foot">
+    <nav aria-label="Footer">
+      <a href="../index.html">All work</a>
+      <a href="../about.html">About</a>
+      <a href="mailto:andinaufal0608@gmail.com">Email</a>
+      <a href="https://linkedin.com/in/andinaufalfm">LinkedIn</a>
+      <a href="https://github.com/sgtandi">GitHub</a>
+      <a href="https://www.behance.net/andinaufal2">Behance</a>
+    </nav>
+    <span class="foot__c">©2026 Andi Naufal · Bali, <time data-clock="Asia/Makassar">--:--</time> WITA</span>
   </footer>
 
-  <script src="../script.js" defer></script>
+  <script src="../script.js?v=gallery2" defer></script>
 </body>
 </html>

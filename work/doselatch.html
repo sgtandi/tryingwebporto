@@ -8,39 +8,50 @@
   <meta name="description" content="DoseLatch: a smart pill box that knows when it's opened, with an iPhone app for schedules, doses and family.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist+Pixel&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=2026-12b">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=gallery2">
 </head>
 <body>
 
-  <header class="top">
-    <div class="wrap top__bar">
-      <a href="../index.html">Andi Naufal</a>
-      <nav class="top__nav" aria-label="Work">
-        <a href="alertaapp.html">Alerta</a>
-        <a href="doselatch.html" aria-current="page">DoseLatch</a>
-        <a href="nusatravela.html">NusaTravela</a>
-        <a href="other.html">Other projects</a>
+  <header class="site">
+    <div class="site__brand">
+      <button class="site__menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+      <a class="site__name" href="../index.html">Andi Naufal</a>
+      <nav class="menu" id="menu" aria-label="Site" hidden>
+        <ul>
+          <li><a href="../index.html">Work <i>↗</i></a></li>
+          <li><a href="../about.html">About <i>↗</i></a></li>
+          <li><a href="../about.html#experience">Experience <i>↗</i></a></li>
+          <li><a href="../work/other.html">Other projects <i>↗</i></a></li>
+          <li><a href="../assets/cv_andinaufal.pdf">Résumé <i>↗</i></a></li>
+          <li><a href="mailto:andinaufal0608@gmail.com">Contact <i>↗</i></a></li>
+        </ul>
+        <a class="menu__mail" href="mailto:andinaufal0608@gmail.com">andinaufal0608@gmail.com</a>
       </nav>
     </div>
+    <span class="site__year">©2026</span>
   </header>
 
   <main class="case">
     <section class="cs-hero">
+      <div class="cs-hero__text">
       <div class="dateline mono">
         <span>Case study 02 / 03</span>
         <span>IoT with an iOS app</span>
       </div>
       <h1 class="cs-title"><span>DoseLatch</span></h1>
       <p class="cs-deck">A smart pill box that knows when it's <em>opened</em>. The iPhone app sets the schedule, the box confirms the dose, and the family can see it.</p>
+        <a class="cs-back" href="../index.html">‹ All work</a>
+      </div>
+      <figure class="cs-hero__img"><img src="../assets/doselatch/web/tilt-home-devices.jpg" alt="DoseLatch home on a tilted iPhone, with a connected pill box" fetchpriority="high"></figure>
+    </section>
 
-      <dl class="cs-meta mono">
+    <dl class="cs-meta mono">
         <div><dt>Product</dt><dd>iPhone app and an ESP32 smart pill box</dd></div>
         <div><dt>Sensor</dt><dd>Reed switch on the lid</dd></div>
         <div><dt>Sign-in</dt><dd>Sign in with Apple</dd></div>
         <div><dt>For</dt><dd>People on regular medication, and the family who help them</dd></div>
       </dl>
-    </section>
 
     <figure class="dl-gallery">
       <div class="mini__gallery">
@@ -116,32 +127,26 @@
     </figure>
 
     <a class="cs-next" href="nusatravela.html">
-      <span class="cs-next__label mono">Next case study: 03 / 03</span>
+      <span class="cs-next__label mono">Next project</span>
       <span class="cs-next__title"><span>NusaTravela</span><span aria-hidden="true">→</span></span>
+    
+      <img class="cs-next__img" src="../assets/nusatravela/hero.jpg" alt="" loading="lazy">
+      <span class="cs-next__arrow" aria-hidden="true">↗</span>
     </a>
   </main>
 
-  <footer class="foot" id="contact">
-    <div class="talk">
-      <h2 class="talk__big">Let’s<br>talk.</h2>
-      <div class="talk__card">
-        <p>Have an app in mind?<br>Say hello.</p>
-        <div class="btns">
-          <a class="btn" href="mailto:andinaufal0608@gmail.com">Email me</a>
-          <a class="btn btn--accent" href="../assets/cv_andinaufal.pdf">Résumé (PDF)</a>
-        </div>
-      </div>
-    </div>
-    <div class="links">
-      <span></span>
-      <div>
-        <div><p class="label">Socials</p><ul><li><a href="https://linkedin.com/in/andinaufalfm">LinkedIn</a></li><li><a href="https://github.com/sgtandi">GitHub</a></li><li><a href="https://www.behance.net/andinaufal2">Behance</a></li></ul></div>
-        <div><p class="label">Pages</p><ul><li><a href="../index.html">Home</a></li><li><a href="#">Back to top</a></li></ul></div>
-      </div>
-    </div>
-    <div class="foot__base"><span>© 2026 Andi Naufal</span><span>Bali, <time data-clock="Asia/Makassar">--:--</time> WITA</span></div>
+  <footer class="foot">
+    <nav aria-label="Footer">
+      <a href="../index.html">All work</a>
+      <a href="../about.html">About</a>
+      <a href="mailto:andinaufal0608@gmail.com">Email</a>
+      <a href="https://linkedin.com/in/andinaufalfm">LinkedIn</a>
+      <a href="https://github.com/sgtandi">GitHub</a>
+      <a href="https://www.behance.net/andinaufal2">Behance</a>
+    </nav>
+    <span class="foot__c">©2026 Andi Naufal · Bali, <time data-clock="Asia/Makassar">--:--</time> WITA</span>
   </footer>
 
-  <script src="../script.js" defer></script>
+  <script src="../script.js?v=gallery2" defer></script>
 </body>
 </html>

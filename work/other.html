@@ -8,56 +8,67 @@
   <meta name="description" content="Smaller apps and designs by Andi Naufal: Qourt, Activandi, Spendify, Remunerasi Pegawai and adiClub.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist+Pixel&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=2026-12b">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=gallery2">
 </head>
 <body>
 
-  <header class="top">
-    <div class="wrap top__bar">
-      <a href="../index.html">Andi Naufal</a>
-      <nav class="top__nav" aria-label="Work">
-        <a href="alertaapp.html">Alerta</a>
-        <a href="doselatch.html">DoseLatch</a>
-        <a href="nusatravela.html">NusaTravela</a>
-        <a href="other.html" aria-current="page">Other projects</a>
+  <header class="site">
+    <div class="site__brand">
+      <button class="site__menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+      <a class="site__name" href="../index.html">Andi Naufal</a>
+      <nav class="menu" id="menu" aria-label="Site" hidden>
+        <ul>
+          <li><a href="../index.html">Work <i>↗</i></a></li>
+          <li><a href="../about.html">About <i>↗</i></a></li>
+          <li><a href="../about.html#experience">Experience <i>↗</i></a></li>
+          <li><a href="../work/other.html">Other projects <i>↗</i></a></li>
+          <li><a href="../assets/cv_andinaufal.pdf">Résumé <i>↗</i></a></li>
+          <li><a href="mailto:andinaufal0608@gmail.com">Contact <i>↗</i></a></li>
+        </ul>
+        <a class="menu__mail" href="mailto:andinaufal0608@gmail.com">andinaufal0608@gmail.com</a>
       </nav>
     </div>
+    <span class="site__year">©2026</span>
   </header>
 
   <main class="case">
     <section class="cs-hero">
+      <div class="cs-hero__text">
       <div class="dateline mono">
         <span>04</span>
         <span>Side projects</span>
       </div>
       <h1 class="cs-title"><span>Other projects</span></h1>
       <p class="cs-deck">Smaller apps and designs, alongside the case studies.</p>
+        <a class="cs-back" href="../index.html">‹ All work</a>
+      </div>
+      <figure class="cs-hero__img"><img src="../assets/other/qourt.jpg" alt="Qourt live match screen on an iPhone, next to an Apple Watch" fetchpriority="high"></figure>
     </section>
 
     <section class="minis" aria-label="Projects">
-      <article class="mini reveal">
+      <article class="mini reveal" id="qourt">
         <div class="mini__img"><img src="../assets/other/qourt.jpg" alt="Qourt live match screen on an iPhone, next to an Apple Watch" width="1100" height="880" loading="lazy"></div>
         <h2 class="mini__t">Qourt</h2>
         <p class="mini__d">Court rotations, queues and live scoreboards for badminton open play.</p>
         <p class="mini__m mono">iPhone · Apple Watch · 2026</p>
       </article>
 
-      <article class="mini reveal">
+      <article class="mini reveal" id="remunerasi">
         <div class="mini__img mini__img--top"><img src="../assets/other/remunerasi.jpg" alt="Remunerasi Puskesmas dashboard for a pay period" width="1440" height="903" loading="lazy"></div>
         <h2 class="mini__t">Remunerasi Pegawai</h2>
         <p class="mini__d">Calculating and checking staff pay for Puskesmas in Kabupaten Mojokerto.</p>
         <p class="mini__m mono">Web app</p>
       </article>
 
-      <article class="mini reveal">
+      <article class="mini reveal" id="spendify">
         <div class="mini__img"><img src="../assets/other/spendify.png" alt="Spendify app icon: a dark card with a gold chip" width="800" height="800" loading="lazy"></div>
         <h2 class="mini__t">Spendify</h2>
         <p class="mini__d">An expense tracker that reads your receipts for you.</p>
         <p class="mini__m mono">iPhone</p>
       </article>
 
-      <article class="mini reveal">
+      <article class="mini reveal" id="activandi">
         <div class="mini__img mini__img--fit"><img src="../assets/other/activandi.jpg" alt="Activandi home screen listing daily activities" width="638" height="1200" loading="lazy"></div>
         <h2 class="mini__t">Activandi</h2>
         <p class="mini__d">Daily activities and a journal to keep up with them.</p>
@@ -78,27 +89,18 @@
     </a>
   </main>
 
-  <footer class="foot" id="contact">
-    <div class="talk">
-      <h2 class="talk__big">Let’s<br>talk.</h2>
-      <div class="talk__card">
-        <p>Have an app in mind?<br>Say hello.</p>
-        <div class="btns">
-          <a class="btn" href="mailto:andinaufal0608@gmail.com">Email me</a>
-          <a class="btn btn--accent" href="../assets/cv_andinaufal.pdf">Résumé (PDF)</a>
-        </div>
-      </div>
-    </div>
-    <div class="links">
-      <span></span>
-      <div>
-        <div><p class="label">Socials</p><ul><li><a href="https://linkedin.com/in/andinaufalfm">LinkedIn</a></li><li><a href="https://github.com/sgtandi">GitHub</a></li><li><a href="https://www.behance.net/andinaufal2">Behance</a></li></ul></div>
-        <div><p class="label">Pages</p><ul><li><a href="../index.html">Home</a></li><li><a href="#">Back to top</a></li></ul></div>
-      </div>
-    </div>
-    <div class="foot__base"><span>© 2026 Andi Naufal</span><span>Bali, <time data-clock="Asia/Makassar">--:--</time> WITA</span></div>
+  <footer class="foot">
+    <nav aria-label="Footer">
+      <a href="../index.html">All work</a>
+      <a href="../about.html">About</a>
+      <a href="mailto:andinaufal0608@gmail.com">Email</a>
+      <a href="https://linkedin.com/in/andinaufalfm">LinkedIn</a>
+      <a href="https://github.com/sgtandi">GitHub</a>
+      <a href="https://www.behance.net/andinaufal2">Behance</a>
+    </nav>
+    <span class="foot__c">©2026 Andi Naufal · Bali, <time data-clock="Asia/Makassar">--:--</time> WITA</span>
   </footer>
 
-  <script src="../script.js" defer></script>
+  <script src="../script.js?v=gallery2" defer></script>
 </body>
 </html>
